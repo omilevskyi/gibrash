@@ -34,7 +34,7 @@ jobs:
           echo "file=${FILE}" >>"${GITHUB_OUTPUT}"
 
       - name: Verify if commit is conventional
-        uses: cocogitto/cocogitto-action@9a9fe03b31c47444290c0d7f9b1ee1b44ee13f20 # v4.1.0
+        uses: cocogitto/cocogitto-action@52d0023b4396897f1815648e553db2ab8d782f3a # v4.2.0
         with:
           command: verify
           args: --ignore-merge-commits --ignore-fixup-commits --file ${{ steps.commit.outputs.file }}
